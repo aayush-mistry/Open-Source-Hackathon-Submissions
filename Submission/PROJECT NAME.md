@@ -3,49 +3,50 @@
 ## Participant Details
 
 **Full Name:**  
-<!-- Write your full name -->
+Aayush Mistry 
 
 **GitHub Username:**  
-<!-- Write your GitHub username -->
+aayush-mistry
 
 **Team Name:**  
-<!-- Write your team name -->
+Meridian
 
 **College/University:**  
-<!-- Write your college/university name -->
+The Maharaja Sayajirao University Vadodara 
 
 ---
 
 ## Project Details
 
 **Project Title:**  
-<!-- Write your project/idea title -->
+ScholarWeb-app
 
 **Project Description:**  
-<!-- Explain what your project does, what problem it solves, and why it matters -->
+ScholarWeb is an AI-powered learning platform that helps students access study materials, quizzes, and learning resources in a modern and organized way.
+
 
 **Tech Stack Used:**  
-<!-- Example: Next.js, Node.js, MongoDB, Supabase, Tailwind CSS, Python, etc. -->
+Next.js, React, Tailwind CSS, Node.js, MongoDB
 
 **GitHub Repository Link:**  
-<!-- Add your public project repository link -->
+https://github.com/aayush-mistry/ScholarWeb-app
 
 **Live Demo Link:**  
-<!-- Add deployed link if available -->
+coming soon...
 
 **Presentation / Demo Video Link:**  
-<!-- Optional but recommended -->
+Not available at the moment
 
 ---
 
 ## Open Source Readiness
 
-- [ ] My project is public on GitHub
-- [ ] My repository has a proper README.md
-- [ ] I have added setup/installation instructions
+- [x] My project is public on GitHub
+- [x] My repository has a proper README.md
+- [x] I have added setup/installation instructions
 - [ ] I have added screenshots/demo where possible
 - [ ] I have added a license file
-- [ ] My project is original and built/updated during the hackathon period
+- [x] My project is original and built/updated during the hackathon period
 
 ---
 
@@ -53,23 +54,23 @@
 
 Please complete these before submitting:
 
-- [ ] I have starred the Memori Labs GitHub repository  
+- [x] I have starred the Memori Labs GitHub repository  
   https://github.com/MemoriLabs/Memori
 
-- [ ] I have followed Memori Labs on LinkedIn  
+- [x] I have followed Memori Labs on LinkedIn  
   https://www.linkedin.com/company/memorilabs/
 
 - [ ] I have followed Memori Labs on X  
   https://x.com/memorilab
 
-- [ ] I have checked Memori Labs social links  
+- [x] I have checked Memori Labs social links  
   https://linktr.ee/memorilabs
 
 ---
 
 ## ID Card Verification
 
-- [ ] I have generated my ID card from https://oshack.xyz
-- [ ] If my ID was not verified, I completed the mandatory verification/giveaway form and tried again
+- [x] I have generated my ID card from https://oshack.xyz
+- [x] If my ID was not verified, I completed the mandatory verification/giveaway form and tried again
 
 ---
